@@ -6,7 +6,6 @@ This repo contains Azure Functions that uses the following Microsoft Cognitive S
 * ImageAnalyzerInDomain (celebrities, landmark)
 * ImageDescriber
 * ImageTagger
-* ImageToTextInterpreter
 * ThumbnailGenerator
 * HandwritingInterpreter
 # Emotion API
