@@ -14,3 +14,14 @@ This repo contains Azure Functions that uses the following Microsoft Cognitive S
 * **SpeechToText** - Convert speech to text.
 * **TextToSpeech** - Convert text to speech.
 * **TextToCall (Bonus)** - Use TextToSpeech to obtain speech WAV file and play the WAV file in a phone call using Twilio.
+
+
+# App Settings
+You will need to add the following app settings to use the Functions in this repo.
+* **AzureWebJobsStorage** - Azure Storage account.
+* **SpeechConnectionString** - Azure Storage account to store speech files when using Bing Speech APIs.  Can be the same value as AzureWebJobsStorage.
+* **VisionSubscriptionKey** - Used for calling the Vision APIs.
+* **SpeechSubscriptionKey** - Used for calling the Bing Speech APIs.
+* **EmotionSubscriptionKey** - Used for calling the Emotion API.
+* **TwilioAccountSid** - Twilio account id.
+* **TwilioAuthToken** - Twilio auth token.
