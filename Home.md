@@ -25,3 +25,11 @@ You will need to add the following app settings to use the Functions in this rep
 * **EmotionSubscriptionKey** - Used for calling the Emotion API.
 * **TwilioAccountSid** - Twilio account id.
 * **TwilioAuthToken** - Twilio auth token.
+**AzureWebJobs_ExtensionsPath** - `d:\home\customExt` (This us the path to the binding extension binaries).  Here are the steps to obtain the binaries:
+
+    1. Clone the repo [WebJobsExtensionSamples](https://github.com/tohling/WebJobsExtensionSamples)
+    2. Open in VS2017
+    3. Build the solution
+    4. Navigate to the folder `..\CognitiveServicesExtension\bin\Debug`
+    5. Copy and paste all the contents of this folder to your Function App's directory `d:\home\customExt`
+    6. Restart the Function App
