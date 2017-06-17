@@ -13,4 +13,4 @@ This repo contains Azure Functions that uses the following Microsoft Cognitive S
 # Bing Speech API
 * **SpeechToText** - Convert speech to text.
 * **TextToSpeech** - Convert text to speech.
-* **TextToCall (Bonus)** - Use TextToSpeech to obtain speech WAV file and submit it as a "call" request through Twilio.
+* **TextToCall (Bonus)** - Use TextToSpeech to obtain speech WAV file and play the WAV file through Twilio in a phone call.
