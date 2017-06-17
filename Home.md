@@ -3,7 +3,7 @@ This repo contains Azure Functions that uses the following Microsoft Cognitive S
 # Vision API
 * **ImageToTextInterpreter** - Extract text within image.
 * **ImageAnalyzer** - Extract properties from image. e.g. color, face, age, and captions such as "a close up of child looking at a camera".
-* **ImageAnalyzerInDomain (celebrities, landmark) **- Derive the celebrity or landmark in the image.
+* **ImageAnalyzerInDomain (celebrities, landmark)**- Derive the celebrity or landmark in the image.
 * **ImageDescriber** - Describe the image, e.g. "Satya Nadella wearing a suit and tie"
 * **ImageTagger** - Tag items in an image.
 * **ThumbnailGenerator** - Generate thumbnail from image given width and height.
