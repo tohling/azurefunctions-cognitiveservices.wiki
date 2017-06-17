@@ -17,7 +17,7 @@ This repo contains Azure Functions that uses the following Microsoft Cognitive S
 
 
 # App Settings
-You will need to add the following app settings to use the Functions in this repo.
+You will need to add the following app settings in your Function App to use the Functions in this repo.
 * **AzureWebJobsStorage** - Azure Storage account.
 * **SpeechConnectionString** - Azure Storage account to store speech files when using Bing Speech APIs.  Can be the same value as AzureWebJobsStorage.
 * **VisionSubscriptionKey** - Used for calling the Vision APIs.
